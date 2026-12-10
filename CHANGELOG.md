@@ -193,3 +193,10 @@ Re-declared at 466a4a92232b after prepared commit fcd0a0e8eb2f failed its requir
 - chore: regenerate audit snapshots after rebasing on the selection eval fixes ([715f64e](https://github.com/ThanhNguyxnOrg/blendops/commit/715f64efc855da02d5c15ba17e40e3ede00feca5))
 - refactor: split the 7.7k-line runtime orchestrator into scripts/runtime/ modules ([5ac71a0](https://github.com/ThanhNguyxnOrg/blendops/commit/5ac71a084c8acafd2082728a005cef9297f64f02))
 
+## [2.0.1] - 2026-12-10
+
+### Other changes
+
+- chore(agent): sync npm and skills.sh distribution metadata ([7383b06](https://github.com/ThanhNguyxnOrg/blendops/commit/7383b06a668d24924ebb636cd48671a30903d555))
+- Update cross-spawn to address critical security advisory ([b24d5cf](https://github.com/ThanhNguyxnOrg/blendops/commit/b24d5cf806fcc7f953ac2e95ccdba0fa522053f0))
+
